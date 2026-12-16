@@ -1,0 +1,4 @@
+streamlit>=1.37,<2
+certifi>=2024.2.2
+sahiapi>=0.3.0
+pyotp>=2.9.0
